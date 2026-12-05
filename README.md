@@ -6,9 +6,6 @@
 </p>
 
 
-![Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-00D9FF?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Security Fundamentals](https://img.shields.io/badge/Topic-Security%20Fundamentals-7B2CBF?style=for-the-badge)
-
 > Understanding the difference between potential sources of harm and weaknesses that can be exploited in cybersecurity.
 
 ## 🎯 What is a Threat?
